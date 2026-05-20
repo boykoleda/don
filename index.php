@@ -3,7 +3,7 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
- <title>Экскурсионное Бюро Казань — Экскурсии по Казани и Татарстану</title>
+ <title>Ramada Экскурсионное Бюро Казань — Экскурсии по Казани и Татарстану</title>
 
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -235,9 +235,9 @@ footer {
  script.onload = function () {
  Widget.init({
  apiUrl: 'https://ekskursii-kazani.ru/api/widget/articles',
- token: '21|W3b0FbMaZfVmGUXXYZzYppMQxicPqGxHECsB5NQH0052d78a',
+ token: '47|5KXBRsbKmnDujvSxQMZxkbO9EtZwY8QRvLHvnDa9c76549de',
  containerId: 'excursion-widget-container',
- userId: 55,
+ userId: 88,
  showKeyboard: false
  });
 
@@ -307,41 +307,6 @@ document.addEventListener('DOMContentLoaded', () => {
  slides.forEach((img, i) => img.classList.toggle('active', i === current));
  }
  setInterval(next, 5000);
-});
-</script>
-
-<!-- ---------- SNOW SCRIPT ---------- -->
-<script>
-document.addEventListener('DOMContentLoaded', () => {
- const snowContainer = document.createElement('div');
- snowContainer.style.position = 'fixed';
- snowContainer.style.top = 0;
- snowContainer.style.left = 0;
- snowContainer.style.width = '100%';
- snowContainer.style.height = '100%';
- snowContainer.style.pointerEvents = 'none';
- snowContainer.style.zIndex = '99999';
- document.body.appendChild(snowContainer);
-
- function createSnowflake() {
- const s = document.createElement('div');
- s.innerHTML = '❄';
- s.style.position = 'absolute';
- s.style.color = 'white';
- s.style.fontSize = Math.random() * 35 + 30 + 'px';
- s.style.left = Math.random() * window.innerWidth + 'px';
- s.style.opacity = 0.6 + Math.random() * 0.4;
- s.style.animation = `fall ${4 + Math.random() * 6}s linear`;
- snowContainer.appendChild(s);
- setTimeout(() => s.remove(), 12000);
- }
- setInterval(createSnowflake, 150);
-
- const style = document.createElement('style');
- style.innerHTML = `
- @keyframes fall { to { transform: translateY(100vh); } }
- `;
- document.head.appendChild(style);
 });
 </script>
 
